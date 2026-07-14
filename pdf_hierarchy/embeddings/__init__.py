@@ -1,0 +1,1 @@
+from pdf_hierarchy.embeddings.generator import EmbeddingGenerator

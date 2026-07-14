@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf_hierarchy"
+version = "0.1.0"
+description = "A PyTorch-like, resource-oriented framework for hierarchy extraction, metadata enrichment, and multi-stage search."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "docling>=2.0.0",
+    "docling-core>=2.0.0",
+    "pydantic>=2.0.0",
+    "pandas>=2.0.0",
+    "sentence-transformers>=3.0.0",
+    "numpy>=1.24.0",
+    "tqdm>=4.65.0",
+    "requests>=2.31.0",
+    "google-genai>=0.1.1",
+    "scikit-learn>=1.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pdf_hierarchy*"]
